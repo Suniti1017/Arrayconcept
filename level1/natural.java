@@ -40,5 +40,6 @@ public class natural {
         for (int i = 0; i < evenIndex; i++) {
             System.out.print(even[i] + " ");
         }
+        sc.close();
     }
 }
